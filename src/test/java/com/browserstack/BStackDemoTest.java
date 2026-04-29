@@ -1,5 +1,5 @@
 package com.browserstack;
-
+import com.browserstack.PercySDK;
 import com.browserstack.SeleniumTest;
 import org.openqa.selenium.By;
 import org.testng.Assert;
@@ -11,6 +11,7 @@ public class BStackDemoTest extends SeleniumTest {
         // navigate to bstackdemo
         driver.get("https://www.bstackdemo.com");
 
+        PercySDK.screenshot(driver, "Screenshot 1");
         // Check the title
         Assert.assertTrue(driver.getTitle().matches("StackDemo"));
 
@@ -21,7 +22,8 @@ public class BStackDemoTest extends SeleniumTest {
 
         // See if the cart is opened or not
         Assert.assertTrue(driver.findElement(By.cssSelector(".float\\-cart__content")).isDisplayed());
-
+        
+        PercySDK.screenshot(driver, "Screenshot 2");
         // Check the product inside the cart is same as of the main page
         String productOnCartText = driver.findElement(By.xpath("//*[@id=\"__next\"]/div/div/div[2]/div[2]/div[2]/div/div[3]/p[1]")).getText();
         Assert.assertEquals(productOnScreenText, productOnCartText);

@@ -1,0 +1,6 @@
+version: 1
+snapshot:
+  percy-css: | 
+    .shelf-container .shelf-item__buy-btn { 
+      background-color: green; 
+    }
