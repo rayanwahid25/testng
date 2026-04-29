@@ -98,3 +98,4 @@ This repository uses the BrowserStack SDK to run tests on BrowserStack. Follow t
 
 ## Notes
 * You can view your test results on the [BrowserStack Automate dashboard](https://www.browserstack.com/automate)
+# testng
